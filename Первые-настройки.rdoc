@@ -1,4 +1,4 @@
-## ((*Postgresql*))
+= Postgresql
 
 * После запуска контейнера запускаем **pgadmin**
 * EMAIL: noemail@noemail.com
