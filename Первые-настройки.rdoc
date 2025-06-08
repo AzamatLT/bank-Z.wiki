@@ -55,12 +55,12 @@ Bootstrap Servers:
 
 === Если по какой-то причине это не сработало, создать топки можно самостоятельно с помощью bash
 
---docker exec -it kafka kafka-topics \
-  --bootstrap-server kafka:9092 \
-  --create \
-  --topic logs \
-  --partitions 1 \
-  --replication-factor 1
+  docker exec -it kafka kafka-topics \
+    --bootstrap-server kafka:9092 \
+    --create \
+    --topic logs \
+    --partitions 1 \
+    --replication-factor 1
 
 
 
