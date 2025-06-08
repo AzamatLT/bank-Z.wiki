@@ -1,54 +1,59 @@
-## Postgresql
-После запуска контейнера запускаем **pgadmin**
-EMAIL: noemail@noemail.com
-PASSWORD: root
+## ((*Postgresql*))
 
-**Добавляем новый сервер**
-my-server
-Указать Connection - (имя контейнера)pg_db
-Имя БД postgres
-Имя пользователя root
-Пароль root
-Галочку сохранить пароль V
+* После запуска контейнера запускаем **pgadmin**
+* EMAIL: noemail@noemail.com
+* PASSWORD: root
 
-## Kafka
-После запуска контейнера настраиваем **Offset Explorer**
-Откройте программу и нажмите «Add New Connection».
+((*Добавляем новый сервер*))
 
-**Основные параметры подключения**
+* my-server
+* Указать Connection - (имя контейнера)pg_db
+* Имя БД postgres
+* Имя пользователя root
+* Пароль root
+* Галочку сохранить пароль V
+
+## ((*Kafka*))
+
+* После запуска контейнера настраиваем **Offset Explorer**
+* Откройте программу и нажмите «Add New Connection».
+
+((*Основные параметры подключения*))
+
 Заполните поля:
-Connection Name: zbank-kafka (любое имя)
-Kafka Cluster Version: 3.6.0 (или ваша версия из confluentinc/cp-kafka:latest)
+* Connection Name: zbank-kafka (любое имя)
+* Kafka Cluster Version: 3.6.0 (или ваша версия из confluentinc/cp-kafka:latest)
 
-**Параметры брокера**
+((*Параметры брокера*))
+
 Bootstrap Servers:
-Для подключения с хоста (Windows/macOS/Linux):
-text
-localhost:29092
-Для подключения из другой Docker-сети:
-text
-kafka:9092
+* Для подключения с хоста (Windows/macOS/Linux): localhost:29092
+* Для подключения из другой Docker-сети: kafka:9092
 
-**Security (если нужно)**
+((*Security (если нужно)*))
+
 В вашем случае используется PLAINTEXT, поэтому:
-Security Protocol: PLAINTEXT
-Остальные поля оставьте пустыми.
+* Security Protocol: PLAINTEXT
+* Остальные поля оставьте пустыми.
 
-**Дополнительные настройки**
-Auto-connect at startup: ✅ (если нужно автоматическое подключение)
-Use JMX: ❌ (если JMX не настроен в Kafka)
+((*Дополнительные настройки*))
 
-**Тестирование подключения**
+* Auto-connect at startup: ✅ (если нужно автоматическое подключение)
+* Use JMX: ❌ (если JMX не настроен в Kafka)
+
+((*Тестирование подключения*))
+
 Нажмите «Test Connection». Если всё правильно, вы увидите:
-Successfully connected to Kafka.
+* Successfully connected to Kafka.
 
-**Сохранение**
+((*Сохранение*))
+
 Нажмите «Save» → «Connect».
 
 
-Топики должны создаваться автоматически при получении кафкой запроса от приложения, если в сервисе есть настройка kafka.topic.logs=logs
+((*Топики должны создаваться автоматически при получении кафкой запроса от приложения, если в сервисе есть настройка kafka.topic.logs=logs*))
 
-Если по какой-то причине это не сработало, создать топки можно самостоятельно с помощью bash:
+((*Если по какой-то причине это не сработало, создать топки можно самостоятельно с помощью bash:*))
 
 `
 docker exec -it kafka kafka-topics \
