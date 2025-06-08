@@ -3,7 +3,7 @@
 EMAIL: noemail@noemail.com
 PASSWORD: root
 
-Добавляем новый сервер
+**Добавляем новый сервер**
 my-server
 Указать Connection - (имя контейнера)pg_db
 Имя БД postgres
@@ -14,10 +14,12 @@ my-server
 ## Kafka
 После запуска контейнера настраиваем **Offset Explorer**
 Откройте программу и нажмите «Add New Connection».
+
 **Основные параметры подключения**
 Заполните поля:
 Connection Name: zbank-kafka (любое имя)
 Kafka Cluster Version: 3.6.0 (или ваша версия из confluentinc/cp-kafka:latest)
+
 **Параметры брокера**
 Bootstrap Servers:
 Для подключения с хоста (Windows/macOS/Linux):
@@ -26,18 +28,23 @@ localhost:29092
 Для подключения из другой Docker-сети:
 text
 kafka:9092
+
 **Security (если нужно)**
 В вашем случае используется PLAINTEXT, поэтому:
 Security Protocol: PLAINTEXT
 Остальные поля оставьте пустыми.
+
 **Дополнительные настройки**
 Auto-connect at startup: ✅ (если нужно автоматическое подключение)
 Use JMX: ❌ (если JMX не настроен в Kafka)
+
 **Тестирование подключения**
 Нажмите «Test Connection». Если всё правильно, вы увидите:
 Successfully connected to Kafka.
+
 **Сохранение**
 Нажмите «Save» → «Connect».
+
 
 Топики должны создаваться автоматически при получении кафкой запроса от приложения, если в сервисе есть настройка kafka.topic.logs=logs
 
@@ -50,5 +57,5 @@ docker exec -it kafka kafka-topics
   --replication-factor 1
 
 
-111
+
 
