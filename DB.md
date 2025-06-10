@@ -21,7 +21,8 @@ CREATE TABLE client_history (
 -- Для settings
 CREATE TABLE settings (
     id BIGSERIAL PRIMARY KEY,
-    card_burning_period int NOT NULL
+    settings VARCHAR(255) NOT NULL,
+    value VARCHAR(255) NOT NULL
 );
 
 -- Для Списка филиалов
