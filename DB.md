@@ -86,3 +86,20 @@ CREATE TABLE accounts (
     id_currency INTEGER 
 );
 
+
+
+Добавляем первичные данные
+
+-- Auto-generated SQL script #202506272231
+INSERT INTO public.currency (currency,currency_russia)
+	VALUES ('RUB','Рубль');
+INSERT INTO public.currency (currency,currency_russia)
+	VALUES ('EUR','Евро');
+INSERT INTO public.currency (currency,currency_russia)
+	VALUES ('USA','Доллар');
+INSERT INTO public.currency (currency,currency_russia)
+	VALUES ('DRA','Драхма');
+INSERT INTO public.currency (currency,currency_russia)
+	VALUES ('GEL','Лари');
+
+
