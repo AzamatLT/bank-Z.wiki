@@ -90,7 +90,7 @@ CREATE TABLE accounts (
 
 Добавляем первичные данные
 
--- Auto-generated SQL script #202506272231
+-- Валюта
 INSERT INTO public.currency (currency,currency_russia)
 	VALUES ('RUB','Рубль');
 INSERT INTO public.currency (currency,currency_russia)
@@ -103,3 +103,22 @@ INSERT INTO public.currency (currency,currency_russia)
 	VALUES ('GEL','Лари');
 
 
+-- Филиалы
+INSERT INTO public.branchs (branchs,addres_branchs)
+	VALUES ('1','Москва');
+INSERT INTO public.branchs (branchs,addres_branchs)
+	VALUES ('2','Санкт Петербург');
+INSERT INTO public.branchs (branchs,addres_branchs)
+	VALUES ('3','Орёл');
+INSERT INTO public.branchs (branchs,addres_branchs)
+	VALUES ('4','Краснодар');
+
+-- Количество дней до сгорания карт 
+INSERT INTO public.settings (settings,valuee)
+	VALUES ('card burn period in days','20');
+
+-- Список операций с физ лицами и картами
+INSERT INTO public.dictionary_operations (operations,operations_russia)
+	VALUES ('create_card','создание карты');
+INSERT INTO public.dictionary_operations (operations,operations_russia)
+	VALUES ('create_clients','создание клиента');
