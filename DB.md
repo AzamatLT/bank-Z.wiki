@@ -68,16 +68,6 @@ CREATE TABLE cards (
 -- Для счетов
 CREATE TABLE accounts (
     id BIGSERIAL PRIMARY KEY,
-    accounts VARCHAR(255) ,
-    accounts_date TIMESTAMP ,
-    cards VARCHAR(255) ,
-    inn VARCHAR(255) ,
-    id_branchs int ,
-    id_currency int ,
-);
-
-CREATE TABLE accounts (
-    id BIGSERIAL PRIMARY KEY,
     account_number VARCHAR(255) ,
     accounts_date TIMESTAMP ,
     card_number VARCHAR(255) L,
